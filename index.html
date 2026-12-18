@@ -39,6 +39,8 @@ tailwind.config = {
   .reveal.show { opacity: 1; transform: none; }
   .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
 
+  .hero-car { background-color: #121110; background-image: linear-gradient(90deg, #121110 0%, rgba(18,17,16,.78) 40%, rgba(18,17,16,.35) 100%), linear-gradient(0deg, #121110 0%, rgba(18,17,16,0) 35%), linear-gradient(180deg, rgba(18,17,16,.7) 0%, rgba(18,17,16,0) 25%), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=70'); background-size: cover; background-position: 70% center; filter: saturate(.8); }
+  @media (max-width: 767px) { .hero-car { background-image: linear-gradient(0deg, #121110 0%, rgba(18,17,16,.55) 60%, rgba(18,17,16,.7) 100%), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=70'); background-position: 62% center; } }
   .marquee { overflow: hidden; white-space: nowrap; }
   .marquee-track { display: inline-flex; animation: scroll 32s linear infinite; }
   .marquee:hover .marquee-track { animation-play-state: paused; }
@@ -115,10 +117,7 @@ tailwind.config = {
 <main id="top">
 <!-- Hero -->
 <section class="relative pt-32 md:pt-40 pb-14 md:pb-20 overflow-hidden">
-  <svg class="absolute right-[-120px] md:right-[-40px] top-24 w-[520px] md:w-[720px] opacity-[.18] pointer-events-none" viewBox="0 0 400 400" fill="none" stroke="#E06D43" stroke-width=".6" aria-hidden="true">
-    <circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70"/><circle cx="200" cy="200" r="30"/>
-    <path d="M200 0V400M0 200H400M60 60L340 340M340 60L60 340" stroke-dasharray="3 5"/>
-  </svg>
+  <div class="hero-car absolute inset-0 pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
     <div class="flex items-center gap-4 mono text-xs text-mute tracking-widest reveal">
       <span>№ 01</span><span class="h-px w-12 bg-line"></span><span>КРАСНОДАР · EST. DETAILING STUDIO</span>
